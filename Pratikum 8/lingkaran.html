@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Soal 1 - Lingkaran</title>
+</head>
+<body>
+
+    <h2>Menghitung Luas dan Keliling Lingkaran</h2>
+
+    <label>Masukkan Jari-jari:</label><br>
+    <input type="number" id="jari" oninput="hitungLingkaran()"><br><br>
+
+    <p>Luas: <span id="luas">-</span></p>
+    <p>Keliling: <span id="keliling">-</span></p>
+
+<script>
+function hitungLingkaran() {
+    let r = document.getElementById("jari").value;
+
+    if (r === "") {
+        document.getElementById("luas").innerText = "-";
+        document.getElementById("keliling").innerText = "-";
+        return;
+    }
+
+    let luas = Math.PI * r * r;
+    let keliling = 2 * Math.PI * r;
+
+    document.getElementById("luas").innerText = luas.toFixed(2);
+    document.getElementById("keliling").innerText = keliling.toFixed(2);
+}
+</script>
+
+</body>
+</html>

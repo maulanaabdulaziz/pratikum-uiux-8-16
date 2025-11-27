@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Soal 4 - Penjumlahan Bilangan</title>
+</head>
+<body>
+
+    <h2>Menghitung Jumlah Dua Bilangan</h2>
+
+    <label>Bilangan 1:</label><br>
+    <input type="number" id="bil1" onchange="jumlahkan()"><br><br>
+
+    <label>Bilangan 2:</label><br>
+    <input type="number" id="bil2" onchange="jumlahkan()"><br><br>
+
+    <p>Hasil Penjumlahan: <span id="hasil">-</span></p>
+
+<script>
+function jumlahkan() {
+    let a = parseFloat(document.getElementById("bil1").value);
+    let b = parseFloat(document.getElementById("bil2").value);
+
+    if (isNaN(a) || isNaN(b)) {
+        document.getElementById("hasil").innerText = "-";
+        return;
+    }
+
+    document.getElementById("hasil").innerText = a + b;
+}
+</script>
+
+</body>
+</html>
